@@ -39,8 +39,5 @@
       "description": "The install's data folder (what you pass as --data). Usually <install folder>/data.",
       "required": true
     }
-  },
-  "network": {
-    "hosts": []
   }
 }
