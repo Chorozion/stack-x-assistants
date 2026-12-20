@@ -1,5 +1,5 @@
 {
-  "$comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com). Local install over stdio; paths come from the plugin's settings.",
+  "_comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com). Local install over stdio; paths come from the plugin's settings.",
   "mcpServers": {
     "stack-x": {
       "command": "${user_config.sophia_bin}",

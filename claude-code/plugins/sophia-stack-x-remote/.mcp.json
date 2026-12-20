@@ -1,5 +1,5 @@
 {
-  "$comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com). One site over HTTPS. The address and the token come from environment variables; never write the token into this file.",
+  "_comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com). One site over HTTPS. The address and the token come from environment variables; never write the token into this file.",
   "mcpServers": {
     "stack-x": {
       "type": "http",
