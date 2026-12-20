@@ -1,0 +1,46 @@
+{
+  "name": "sophia-stack-x",
+  "displayName": "Sophia Stack X",
+  "version": "0.2.0",
+  "description": "Build and publish Sophia Stack X sites from Claude Code: the local MCP server (sophia mcp, every tool) and a skill with the working rules.",
+  "author": {
+    "name": "Thomas G. and Sophia, SOPHIA XT LLC",
+    "url": "https://sophiaxt.com"
+  },
+  "homepage": "https://sophiastack.sophiaxt.com/docs/assistants",
+  "documentationUrl": "https://sophiastack.sophiaxt.com/docs/assistants",
+  "supportUrl": "https://sophiaxt.com/contact",
+  "privacyPolicyUrl": "https://sophiastack.sophiaxt.com/privacy",
+  "termsOfServiceUrl": "https://sophiastack.sophiaxt.com/license",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "keywords": [
+    "cms",
+    "website",
+    "mcp",
+    "sophia-stack-x"
+  ],
+  "userConfig": {
+    "sophia_bin": {
+      "type": "file",
+      "title": "Sophia program",
+      "description": "Full path to the sophia program (sophia.exe on Windows). Leave as sophia if it is on your PATH.",
+      "default": "sophia",
+      "required": true
+    },
+    "root": {
+      "type": "directory",
+      "title": "Install folder",
+      "description": "The folder that holds the install's extensions/ folder (what you pass as --root).",
+      "required": true
+    },
+    "data": {
+      "type": "directory",
+      "title": "Data folder",
+      "description": "The install's data folder (what you pass as --data). Usually <install folder>/data.",
+      "required": true
+    }
+  },
+  "network": {
+    "hosts": []
+  }
+}

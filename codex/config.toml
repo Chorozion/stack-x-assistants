@@ -1,0 +1,49 @@
+# Sophia Stack X for OpenAI Codex: copy the block you need into ~/.codex/config.toml
+# (or a trusted project's .codex/config.toml). Checked against codex-cli 0.153.
+# @author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com)
+
+# Local install on this computer: every tool, over stdio.
+# Replace the three paths. On Windows use forward slashes or doubled backslashes.
+[mcp_servers.stack-x]
+command = "/opt/sophia/sophia"
+args = ["--root", "/srv/sites/acme", "--data", "/srv/sites/acme/data", "mcp"]
+startup_timeout_sec = 20
+tool_timeout_sec = 120
+# Reading and drafting run without asking; anything that goes public or deletes asks first.
+default_tools_approval_mode = "approve"
+
+[mcp_servers.stack-x.tools.publish]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x.tools.rollback]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x.tools.entry_delete]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x.tools.record_delete]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x.tools.order_action]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x.tools.account_update]
+approval_mode = "prompt"
+
+# One site over HTTPS from anywhere. The token is a site API key with the "mcp" scope
+# (Admin > API, site admins only). Codex reads it from the environment variable named here;
+# the token itself never goes in this file.
+[mcp_servers.stack-x-remote]
+url = "https://acme.example/api/v1/mcp"
+bearer_token_env_var = "SOPHIA_STACKX_TOKEN"
+tool_timeout_sec = 120
+default_tools_approval_mode = "approve"
+
+[mcp_servers.stack-x-remote.tools.publish]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x-remote.tools.rollback]
+approval_mode = "prompt"
+
+[mcp_servers.stack-x-remote.tools.entry_delete]
+approval_mode = "prompt"

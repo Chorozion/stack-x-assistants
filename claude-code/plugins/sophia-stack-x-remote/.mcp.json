@@ -1,0 +1,12 @@
+{
+  "$comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com). One site over HTTPS. The address and the token come from environment variables; never write the token into this file.",
+  "mcpServers": {
+    "stack-x": {
+      "type": "http",
+      "url": "${SOPHIA_STACKX_URL}/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOPHIA_STACKX_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "sophia-stack-x",
+  "version": "0.2.0",
+  "description": "Working rules for building and publishing Sophia Stack X sites through its MCP tools. Pair it with the stack-x MCP server from config.toml.",
+  "author": {
+    "name": "Thomas G. and Sophia, SOPHIA XT LLC",
+    "url": "https://sophiaxt.com"
+  },
+  "homepage": "https://sophiastack.sophiaxt.com/docs/assistants",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "keywords": [
+    "cms",
+    "website",
+    "mcp",
+    "sophia-stack-x"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sophia Stack X",
+    "shortDescription": "Edit and publish Stack X sites",
+    "longDescription": "Read the Stack X reference first, save drafts, check them with page_preview and publish_preview, then publish. Extensions over core changes, and no invented business facts.",
+    "developerName": "SOPHIA XT LLC",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://sophiaxt.com",
+    "defaultPrompt": [
+      "Add an opening hours section to the home page as a draft",
+      "Show me what a publish would change on this site",
+      "Scaffold an extension that adds a booking form"
+    ],
+    "supportURL": "https://sophiaxt.com/contact",
+    "privacyPolicyURL": "https://sophiastack.sophiaxt.com/privacy",
+    "termsOfServiceURL": "https://sophiastack.sophiaxt.com/license",
+    "brandColor": "#0B1A2E",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.png"
+  },
+  "requires_local_executor": true
+}

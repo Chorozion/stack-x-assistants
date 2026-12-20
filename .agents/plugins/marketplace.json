@@ -1,0 +1,21 @@
+{
+  "$comment": "@author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com)",
+  "name": "sophia-stack-x",
+  "interface": {
+    "displayName": "Sophia Stack X"
+  },
+  "plugins": [
+    {
+      "name": "sophia-stack-x",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sophia-stack-x"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

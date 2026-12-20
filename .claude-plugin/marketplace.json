@@ -1,0 +1,22 @@
+{
+  "name": "sophia-stack-x",
+  "owner": {
+    "name": "Thomas G. and Sophia, SOPHIA XT LLC",
+    "url": "https://sophiaxt.com"
+  },
+  "metadata": {
+    "description": "Sophia Stack X plugins for Claude Code. @author Thomas G. and Sophia, SOPHIA XT LLC (sophiaxt.com)"
+  },
+  "plugins": [
+    {
+      "name": "sophia-stack-x",
+      "source": "./claude-code/plugins/sophia-stack-x",
+      "description": "Local install over stdio (sophia mcp): every tool, including extensions, media upload, backups and the inbox."
+    },
+    {
+      "name": "sophia-stack-x-remote",
+      "source": "./claude-code/plugins/sophia-stack-x-remote",
+      "description": "One site over HTTPS (/api/v1/mcp) with a site token from SOPHIA_STACKX_TOKEN."
+    }
+  ]
+}
